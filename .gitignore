@@ -7,3 +7,5 @@ dataset/
 *.pkl
 backups/
 *.dump
+# Old model backups
+backend/trained_models/backup_before_url_fix/
