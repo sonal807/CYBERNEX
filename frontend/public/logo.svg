@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" fill="none">
+  <defs>
+    <linearGradient id="shield" x1="8" y1="5" x2="55" y2="58">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M32 4 56 13V29C56 44 46 55 32 61 18 55 8 44 8 29V13L32 4Z"
+        fill="#12243A" stroke="url(#shield)" stroke-width="3"/>
+
+  <path d="M20 31 28 39 44 22"
+        stroke="#38BDF8" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M32 12V19M32 45V52"
+        stroke="#2563EB" stroke-width="2"/>
+
+  <text x="70" y="38" fill="#F1F5F9"
+        font-family="Arial, sans-serif"
+        font-size="29" font-weight="700"
+        letter-spacing="1.2">CYBERNEX</text>
+</svg>
